@@ -5,7 +5,7 @@
 java = "25"
 springBoot = "4.1.0"
 # Spring Boot 4.1 の BOM が管理しないものだけここでバージョンを指定する
-swaggerRequestValidator = "2.44.9"
+swaggerRequestValidator = "2.46.1"
 # Bucket4j は JDK ごとに artifact が分かれている。無印の bucket4j-core は 8.10.1 で
 # 更新が止まっており、JDK 17 以降は bucket4j_jdk17-core が現行（Java 25 でもこれを使う）。
 bucket4j = "8.19.0"
